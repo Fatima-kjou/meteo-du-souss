@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+   
+  <h1>🌤️ La météo du Souss</h1>
+
+  <!-- Boutons des 4 villes -->
+  <div class="villes">
+    <button data-ville="Agadir">Agadir</button>
+    <button data-ville="Belfaa">Belfaa</button>
+    <button data-ville="Tiznit">Tiznit</button>
+    <button data-ville="Taroudant">Taroudant</button>
+  </div>
+
+  <!-- Recherche + Favoris - ba9i ma khdaminch daba, ghadi n-khdmohom f Étape 5 -->
+  <div class="recherche-zone">
+    <input id="recherche" placeholder="Rechercher une ville...">
+    <button id="btnRecherche">🔍 Rechercher</button>
+    <button id="btnFav">⭐ Ajouter aux favoris</button>
+  </div>
+
+  <div id="favoris"></div>
+
+  <!-- HNA fin ghadi t-ban l-carte l-7a9i9iya -->
+  <div id="resultat" class="card">⏳ Chargement...</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

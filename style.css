@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    padding: 30px 15px;
+    text-align: center;
+    background: linear-gradient(180deg, #a8d0f0, #e8f2fd);
+    color: #1a2a3a;
+}
+
+body.ensoleille {
+    background: linear-gradient(180deg, #fde68a, #fef3c7);
+}
+
+body.nuageux {
+    background: linear-gradient(180deg, #dfe6e9, #f1f2f6);
+}
+
+body.pluie {
+    background: linear-gradient(180deg, #74b9ff, #dfe6e9);
+}
+
+
+h1 {
+    font-size: 34px;
+    font-weight: 800;
+    color: #1a2a3a;
+}
+
+h1 span {
+    color: #0984e3;
+}
+
+
+.recherche-zone {
+    max-width: 550px;
+    margin: 18px auto;
+    display: flex;
+    gap: 0;
+    background: white;
+    border-radius: 50px;
+    padding: 5px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+}
+
+.recherche-zone input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 10px 15px;
+    border-radius: 50px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.recherche-zone button {
+    border: none;
+    border-radius: 50px;
+    padding: 10px 18px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#btnRecherche {
+    background: #0984e3;
+    color: white;
+}
+
+#btnFav {
+    background: #ffeaa7;
+    margin-left: 5px;
+}
+
+
+.villes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.villes button {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, .8);
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, .06);
+}
+
+button.active {
+    background: linear-gradient(90deg, #0984e3, #6c5ce7) !important;
+    color: white !important;
+}
+
+#favoris {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+}
+
+#favoris button {
+    background: #ffeaa7;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+.card {
+    background: rgba(255, 255, 255, .75);
+    backdrop-filter: blur(8px);
+    max-width: 650px;
+    margin: 22px auto;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
+    text-align: left;
+}
+
+.card h2 {
+    font-size: 28px;
+}
+
+.temp {
+    font-size: 62px;
+    font-weight: 800;
+    line-height: 1;
+    margin: 5px 0;
+}
+
+.card h3 {
+    margin: 20px 0 12px;
+}
+
+/* 5 jours - 5 cartes bida */
+.prev {
+    display: flex;
+    gap: 10px;
+}
+
+.jour {
+    background: white;
+    padding: 16px 8px;
+    border-radius: 18px;
+    flex: 1;
+    font-size: 13px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .05);
+}
+
+.jour b {
+    font-size: 15px;
+}
+
+.erreur {
+    color: #d63031;
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    .temp {
+        font-size: 48px;
+    }
+
+    .prev {
+        flex-direction: column;
+    }
+}

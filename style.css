@@ -185,3 +185,64 @@ button.active {
         flex-direction: column;
     }
 }
+/* ===== TÉLÉPHONE : hna fin kay-t9ad l-affichage ===== */
+@media (max-width: 600px) {
+  body {
+    padding: 15px 10px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  /* Recherche : input l-fo9, boutons l-te7t */
+  .recherche-zone {
+    flex-direction: column;
+    border-radius: 20px;
+    padding: 10px;
+    gap: 8px;
+  }
+  .recherche-zone input {
+    width: 100%;
+    text-align: center;
+  }
+  #btnRecherche, #btnFav {
+    width: 100%;
+  }
+
+  /* 4 boutons : 2 f kol setr */
+  .villes {
+    gap: 8px;
+  }
+  .villes button {
+    flex: 1 1 45%;
+    padding: 10px 5px;
+    font-size: 14px;
+  }
+
+  /* Carte : sghira w f l-west */
+  .card, #resultat {
+    padding: 18px 14px;
+    border-radius: 20px;
+  }
+  .temp {
+    font-size: 46px;
+  }
+
+  /* 5 jours : wa7ed l-te7t wa7ed, machi 7da b3d */
+  .prev {
+    flex-direction: column;
+  }
+  .jour {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    padding: 12px 15px;
+  }
+
+  #favoris button {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+}
